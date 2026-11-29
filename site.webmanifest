@@ -1,0 +1,20 @@
+{
+ "name": "Prothes Barai | Software Engineer",
+ "short_name": "Prothes",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#060f22",
+ "theme_color": "#060f22",
+ "icons": [
+  {
+   "src": "/img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

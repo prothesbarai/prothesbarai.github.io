@@ -1,0 +1,61 @@
+(function(){
+  var D={"email": "engr.prothes@gmail.com", "help": [["help", "show this list"], ["whoami", "who is Prothes"], ["about", "what I bring to a team"], ["experience", "career progression"], ["skills", "tech stack"], ["projects", "apps and tools"], ["packages", "open-source packages"], ["education", "education and training"], ["certificates", "verified certificates"], ["contact", "how to reach me"], ["links", "all my profiles"], ["resume", "request my CV"], ["hire", "email me right now"], ["open <page>", "go to a page, e.g. open tools"], ["theme", "toggle dark or light mode"], ["ls", "list all pages"], ["neofetch", "quick summary"], ["clear", "clear the screen"]], "welcome": ["Welcome! This is Prothes Barai's interactive portfolio terminal.", "Type <<help>> or tap a command below. Tab autocompletes, the up arrow shows history.", "Recruiters: try <<whoami>>, <<experience>> or <<hire>>."], "chips": ["help", "whoami", "experience", "skills", "projects", "contact", "hire"], "whoami": ["Prothes Barai", "Senior Software Engineer @ PaiNest · Founder, PSBM Labs", "Flutter · Go (Golang) · Python · AI/ML · Dhaka, Bangladesh", "Open to full-time, remote and relocation roles."], "about": ["What I bring to a team:", "  • End-to-end ownership of mobile products, from architecture to store release", "  • Clean architecture: Provider + Repository pattern with clear UI, logic and data layers", "  • Offline-first apps with Hive caching and reliable REST API sync", "  • Push notifications (FCM), deep linking and QR-scan deep linking", "  • Go backend development: REST APIs, authentication, MySQL and Firebase", "  • Python for ML model training, product-based search and automation", "  • Package-level thinking: documented, reusable libraries other teams can adopt", "  • Mentoring and clear communication, built from 2+ years of teaching"], "experience": ["Apr 2025 – Present  Senior Software Engineer — PaiNest, Dhaka", "Ongoing  Founder, PSBM Labs — Software company", "2023 – 2025  ICT Lecturer and IT Trainer — WSB Academy, Barisal", "Details: [about page](@pages/about.html)"], "skills": ["Flutter: Dart, Provider, Repository Pattern, Hive, Push Notifications (FCM), Deep Linking, QR Scan Deep Linking, Android, iOS", "Backend (Go): REST APIs, Authentication, Clean Project Structure, MySQL, JSON", "Firebase: Authentication, Realtime Database, Firestore, Analytics, Crashlytics, FCM", "Python and AI/ML: Kaggle model training, product-based search, automation, OpenCV, TensorFlow, Pandas, NumPy, Scikit-learn", "Databases: MySQL, SQLite, Firebase, Hive", "Web: HTML5, CSS3, JavaScript, Bootstrap 5, WordPress", "Mobile languages: Kotlin, Java, Dart, Android Studio", "Practices: Agile, Git, GitHub, Testing, Debugging, Performance Optimization", "Also: C, C++, Unreal Engine, Figma, VS Code, PHP, Node.js"], "projects": ["• [PaiNest Super App (Paikaree)](https://play.google.com/store/apps/details?id=com.paikaree.bd) — Flutter · Provider · Hive · Go API · Firebase", "• [PAI Merchant, PAI B2B and PaiBridge](https://play.google.com/store/apps/details?id=com.paikaree.paimerchant) — Flutter · Provider · Hive · Go API", "• [Text Studio](https://play.google.com/store/apps/dev?id=5400973174111764815) — Flutter · AdMob", "• DailyShield — Flutter · ML Kit", "• Wash Room Management — HTML · CSS · JavaScript", "• Virtual Assistant Robot — Python · PyAudio · PyWiki", "• [Gaming Express Pro](https://gamingexpresspro.com/) — WordPress · WooCommerce", "• [PSBM Labs](https://psbmlabs.github.io/) — Software company", "All projects: <<open projects>>   Live tools: <<open tools>>"], "packages": ["• [unified_analytics_kit](https://github.com/psbmlabs/unified_analytics_kit) — Open source · Flutter · Dart", "• [payflow](https://github.com/psbmlabs/payflow) — Open source · Flutter"], "education": ["2022  B.Sc. in Computer Science and Engineering — Barisal Information Technology College", "2024  Gaming Software Development — MSB Academy", "2022 – 2023  Android Software Development — Bongo Academy", "2020 – 2021  Professional Web Design — Pixel IT Institute"], "certs": ["• [Cyber Hygiene](https://prothesbarai.github.io/prothesbarai/certificates/Cyber%20Hygiene.pdf)", "• [Deep Learning Fundamentals](https://prothesbarai.github.io/prothesbarai/certificates/Deep%20Learning%20Fundamentals.pdf)", "• [Mobile App Development With Flutter](https://prothesbarai.github.io/collect/web_certificate/alison_flutter.pdf)"], "contact": ["Email   : [engr.prothes@gmail.com](mailto:engr.prothes@gmail.com)", "Email 2 : [developerprothes16@gmail.com](mailto:developerprothes16@gmail.com)", "Phone   : [+880 1317-818826](tel:+8801317818826)", "WhatsApp: [wa.me/8801317818826](https://wa.me/8801317818826)", "LinkedIn: [prothesbarai](https://bd.linkedin.com/in/prothesbarai)", "Or just type <<hire>>"], "links": ["• [Portfolio](https://prothesbarai.github.io/)", "• [PSBM Labs](https://psbmlabs.github.io/)", "• [GitHub](https://github.com/prothesbarai)", "• [LinkedIn](https://bd.linkedin.com/in/prothesbarai)", "• [Google Play](https://play.google.com/store/apps/dev?id=5400973174111764815)", "• [TryHackMe](https://tryhackme.com/p/engr.prothes)", "• [YouTube](https://www.youtube.com/@developerprothes)", "• [Facebook](https://www.facebook.com/engr.prothes/)"], "neofetch": ["prothes@portfolio", "----------------", "Role     : Senior Software Engineer", "Company  : PaiNest", "Stack    : Flutter, Go, Python, Firebase", "Packages : unified_analytics_kit, payflow", "Location : Dhaka, Bangladesh", "Status   : Open to opportunities"]},d=document,sc=d.currentScript||d.querySelector('script[src*="terminal.js"]'),root=new URL('../',sc.src).href;
+  var U=function(u){return u.charAt(0)==='@'?root+u.slice(1):u};
+  var b=d.createElement('button');b.className='tm-fab';b.type='button';b.setAttribute('aria-label','Open interactive terminal');b.setAttribute('aria-expanded','false');b.innerHTML='<span>&gt;_</span>';
+  var tip=d.createElement('div');tip.className='tm-tip';tip.textContent='Recruiters: try my terminal';
+  var p=d.createElement('div');p.className='tm';p.setAttribute('role','dialog');p.setAttribute('aria-label','Interactive portfolio terminal');p.hidden=true;
+  p.innerHTML='<div class="tm-h"><i></i><i></i><i></i><span>prothes@portfolio: ~</span><button type="button" class="tm-x" aria-label="Close terminal">&times;</button></div><div class="tm-b" role="log"></div><div class="tm-c"></div><label class="tm-i"><span>$</span><input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command"></label>';
+  d.body.appendChild(b);d.body.appendChild(tip);d.body.appendChild(p);
+  var out=p.querySelector('.tm-b'),inp=p.querySelector('input'),chips=p.querySelector('.tm-c'),H=[],hi=0;
+  function parse(s){
+    var f=d.createDocumentFragment(),re=/\[([^\]]+)\]\(([^)]+)\)|<<([^>]+)>>/g,i=0,m;
+    while((m=re.exec(s))){
+      if(m.index>i)f.appendChild(d.createTextNode(s.slice(i,m.index)));
+      var a=d.createElement('a');
+      if(m[3]){a.textContent=m[3];a.href='#';a.className='tm-cmd';a.setAttribute('data-c',m[3])}
+      else{a.textContent=m[1];a.href=U(m[2]);if(m[2].charAt(0)!=='@'&&m[2].indexOf('mailto:')!==0){a.target='_blank';a.rel='noopener'}}
+      f.appendChild(a);i=re.lastIndex}
+    if(i<s.length)f.appendChild(d.createTextNode(s.slice(i)));return f}
+  function line(s,c){var e=d.createElement('div');e.className='tm-l'+(c?' '+c:'');e.appendChild(parse(s));out.appendChild(e);out.scrollTop=out.scrollHeight}
+  function print(L,c){(typeof L==='string'?[L]:L).forEach(function(x){line(x,c)})}
+  var OPEN={home:'index.html',about:'pages/about.html',skills:'pages/skills.html',services:'pages/services.html',projects:'pages/live_projects.html',websites:'pages/website.html',animations:'pages/animation.html',tools:'pages/tools.html',ai:'pages/artificial%20intiligence.html',certificates:'pages/certificate.html',notes:'pages/help.html',faq:'pages/faq.html',contact:'pages/contact.html',blog:'pages/blog.html'};
+  var C={
+    help:function(){print(['Available commands:'].concat(D.help.map(function(h){return '  <<'+h[0]+'>>  '+h[1]})))},
+    whoami:function(){print(D.whoami)},about:function(){print(D.about)},skills:function(){print(D.skills)},
+    experience:function(){print(D.experience)},projects:function(){print(D.projects)},packages:function(){print(D.packages)},
+    education:function(){print(D.education)},certificates:function(){print(D.certs)},contact:function(){print(D.contact)},
+    links:function(){print(D.links)},ls:function(){print(Object.keys(OPEN).map(function(k){return '<<open '+k+'>>'}).join('  '))},
+    neofetch:function(){print(D.neofetch)},
+    resume:function(){print('Opening the CV request form...');window.open('https://forms.gle/kbL1ise1a4drt4Yq5','_blank','noopener')},
+    hire:function(){print('Opening your mail app to contact Prothes...','ok');setTimeout(function(){location.href='mailto:'+D.email+'?subject='+encodeURIComponent('Job opportunity for Prothes Barai')},500)},
+    open:function(a){var k=(a[0]||'').toLowerCase();if(OPEN[k]){print('Opening '+k+'...','ok');setTimeout(function(){location.href=U('@'+OPEN[k])},350)}else print('Usage: open <'+Object.keys(OPEN).join('|')+'>','err')},
+    theme:function(a){var R=d.documentElement,cur=R.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark'),n=(a[0]==='dark'||a[0]==='light')?a[0]:(cur==='dark'?'light':'dark');R.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}print('Theme set to '+n,'ok')},
+    clear:function(){out.innerHTML=''},exit:function(){close()},
+    sudo:function(a){if(a.join(' ').indexOf('hire')>-1){print(['[sudo] password for recruiter: ********','Access granted. Excellent decision.'],'ok');C.hire()}else print('prothes is not in the sudoers file. This incident will be reported.','err')}
+  };
+  function run(v){
+    v=v.trim();if(!v)return;var ec=d.createElement('div');ec.className='tm-l tm-echo';var sp=d.createElement('span');sp.className='tm-p';sp.textContent='$ ';ec.appendChild(sp);ec.appendChild(d.createTextNode(v));out.appendChild(ec);out.scrollTop=out.scrollHeight;H.push(v);hi=H.length;
+    var a=v.split(/\s+/),n=a.shift().toLowerCase();
+    if(C[n])C[n](a);else print('command not found: '+n.replace(/[<>\[\]]/g,'')+'. Type <<help>> to see commands.','err')}
+  function open(){p.hidden=false;requestAnimationFrame(function(){p.classList.add('on')});b.setAttribute('aria-expanded','true');tip.classList.remove('on');inp.focus();if(!out.children.length)welcome()}
+  function close(){p.classList.remove('on');b.setAttribute('aria-expanded','false');setTimeout(function(){p.hidden=true},200)}
+  function welcome(){print(D.welcome)}
+  chips.innerHTML=D.chips.map(function(c){return '<button type="button" data-c="'+c+'">'+c+'</button>'}).join('');
+  p.addEventListener('click',function(e){
+    var t=e.target.closest('[data-c]');if(t){e.preventDefault();run(t.getAttribute('data-c'));inp.focus()}
+    if(e.target.closest('.tm-x'))close()});
+  b.addEventListener('click',function(){p.hidden?open():close()});
+  inp.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){run(inp.value);inp.value=''}
+    else if(e.key==='ArrowUp'){if(hi>0){hi--;inp.value=H[hi]||''}e.preventDefault()}
+    else if(e.key==='ArrowDown'){if(hi<H.length){hi++;inp.value=H[hi]||''}e.preventDefault()}
+    else if(e.key==='Tab'){e.preventDefault();var v=inp.value.toLowerCase(),a=v.split(' ');
+      if(a.length===1){var m=Object.keys(C).filter(function(k){return k.indexOf(v)===0});if(m.length===1)inp.value=m[0]+(m[0]==='open'||m[0]==='sudo'?' ':'');else if(m.length>1)print(m.join('  '))}
+      else if(a[0]==='open'){var o=Object.keys(OPEN).filter(function(k){return k.indexOf(a[1])===0});if(o.length===1)inp.value='open '+o[0]}}
+    else if(e.key==='Escape')close()});
+  d.addEventListener('keydown',function(e){
+    if(e.key==='`'&&!/INPUT|TEXTAREA|SELECT/.test((e.target.tagName||''))){e.preventDefault();p.hidden?open():close()}
+    else if(e.key==='Escape'&&!p.hidden)close()});
+  try{if(!sessionStorage.getItem('tmtip')){setTimeout(function(){if(p.hidden){tip.classList.add('on');setTimeout(function(){tip.classList.remove('on')},7000)}sessionStorage.setItem('tmtip','1')},4500)}}catch(e){}
+  tip.addEventListener('click',open);
+})();

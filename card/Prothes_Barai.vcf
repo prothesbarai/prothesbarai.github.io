@@ -1,0 +1,19 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Barai;Prothes;;;
+FN:Prothes Barai
+ORG:PSBM Labs
+TITLE:Software Engineer
+TEL;TYPE=CELL:+8801317818826
+TEL;TYPE=CELL:+8801870988995
+TEL;TYPE=CELL:+8801521229494
+EMAIL;TYPE=INTERNET:engr.prothes@gmail.com
+EMAIL;TYPE=INTERNET:developerprothes16@gmail.com
+URL:https://prothesbarai.github.io
+URL:https://psbmlabs.github.io
+URL:https://github.com/prothesbarai
+URL:https://bd.linkedin.com/in/prothesbarai
+URL:https://www.facebook.com/engr.prothes
+ADR;TYPE=WORK:;;;Dhaka;;;Bangladesh
+NOTE:WhatsApp +8801317818826 and +8801870988995
+END:VCARD

@@ -274,3 +274,6 @@ h1,.typed,.lead{overflow-wrap:break-word}
 .vchint{text-align:center;color:var(--mu);margin:22px 0 0;font-size:.92rem}
 @media(prefers-reduced-motion:reduce){.flip,.tilt{transition:none}}
 
+
+/* banners */
+.pc:hover .th{transform:scale(1.05)}.lks{display:flex;gap:20px;flex-wrap:wrap}.lks a{margin-top:8px}

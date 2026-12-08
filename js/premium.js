@@ -44,3 +44,5 @@
         for(var j=i+1;j<N;j++){var q=P[j],dx=p.x-q.x,dy=p.y-q.y,dd=dx*dx+dy*dy;if(dd<14400){x.globalAlpha=(1-dd/14400)*.35;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}}}
       requestAnimationFrame(a)})()}
 })();
+
+(function(){document.querySelectorAll('.ctabs').forEach(function(f){var bs=f.querySelectorAll('.tabs button'),ps=f.querySelectorAll('.pane');bs.forEach(function(b,i){b.addEventListener('click',function(){bs.forEach(function(x,j){x.setAttribute('aria-selected',j===i?'true':'false');ps[j].hidden=j!==i})})})})})();

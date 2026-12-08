@@ -277,3 +277,4 @@ h1,.typed,.lead{overflow-wrap:break-word}
 
 /* banners */
 .pc:hover .th{transform:scale(1.05)}.lks{display:flex;gap:20px;flex-wrap:wrap}.lks a{margin-top:8px}
+.code .tabs{display:flex;gap:6px;margin-left:10px;flex-wrap:wrap}.code .tabs button{background:none;border:1px solid transparent;color:#8fa3c8;font:inherit;font-size:.78rem;padding:4px 11px;border-radius:8px;cursor:pointer;transition:.2s}.code .tabs button:hover{color:#cfe0ff}.code .tabs button[aria-selected=true]{background:rgba(11,206,175,.14);border-color:rgba(79,227,201,.4);color:#7ef0dc}.code .pane[hidden]{display:none}
